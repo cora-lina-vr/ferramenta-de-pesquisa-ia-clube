@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #f5f6fa;
+    color: #222;
+}
+
+/* Topbar */
+.topbar {
+    background: white;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.topbar .logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ff6600;
+}
+
+.topbar nav a {
+    margin-left: 24px;
+    color: #444;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Layout */
+.layout {
+    display: flex;
+    padding: 20px 40px;
+    gap: 32px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    height: fit-content;
+    border: 1px solid #ddd;
+}
+
+.sidebar h2 {
+    margin-bottom: 12px;
+}
+
+/* Accordion */
+/* Botão accordion com seta à direita */
+.accordion {
+  width: 100%;
+  background: none;
+  text-align: left;
+  padding: 5px 0;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  color: #444;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.arrow::before {
+  content: "▾"; /* seta para baixo */
+  display: inline-block;
+  transition: transform 0.2s ease;
+  font-size: 24px;
+  color: #666;
+  margin-left: 8px;
+}
+
+.accordion.active .arrow::before {
+  transform: rotate(180deg); /* vira para cima */
+}
+
+/* Painel colapsável com transição suave */
+.panel {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.25s ease;
+  margin-left: 10px;
+  padding: 0; /* padding será aplicado quando aberto via conteúdo */
+}
+
+.panel.open {
+  /* um valor grande para permitir crescer conforme o conteúdo */
+  max-height: 800px;
+  padding: 0px 0;
+}
+
+
+.panel label {
+  display: block;
+  margin: 8px;
+  font-size: 14px;
+}
+
+
+.sidebar-buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.clear-btn {
+    background: #eee;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.filter-btn {
+    background: #7b4cff;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Content */
+.content h1 {
+    margin-bottom: 16px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.04);
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    background: #f0f2ff;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: #4c46d6;
+}
